@@ -2,7 +2,8 @@
 import { Link } from 'react-router-dom';
 import { useCartContext } from '../context/CartContext'
 import { useWishlistContex } from '../context/WishlistContext';
-import { slugify } from '../utils/Slug';
+import { slugify } from '../utils/slug';
+
 
 
 
