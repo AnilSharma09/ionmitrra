@@ -79,12 +79,12 @@ export default function Header() {
           <img src="/logo.webp" alt="IonMitrra logo" className="w-32 sm:w-40" />
         </Link>
 
-        {/* Desktop search */}
+        
         <div className="hidden md:block flex-1 max-w-md mx-8">
           <SearchBar />
         </div>
 
-        {/* Desktop nav */}
+        
         <nav className="hidden md:flex items-center gap-7 text-lg">
           <NavLink to="/" end className={desktopLink}>Home</NavLink>
           <NavLink to="/products" className={desktopLink}>Products</NavLink>
@@ -110,7 +110,7 @@ export default function Header() {
           </NavLink>
         </nav>
 
-        {/* Mobile icons + hamburger */}
+        
         <div className="flex items-center gap-1 md:hidden">
           <Link
             to="/cart"
@@ -137,12 +137,12 @@ export default function Header() {
         </div>
       </div>
 
-      {/* Mobile search (hamburger ke bahar, hamesha dikhta hai) */}
+      
       <div className="md:hidden px-4 pb-3">
         <SearchBar />
       </div>
 
-      {/* Mobile menu */}
+      
       <nav
         id="mobile-menu"
         className={`md:hidden relative overflow-hidden bg-white border-t border-gray-100 transition-[max-height] duration-300 ease-in-out ${

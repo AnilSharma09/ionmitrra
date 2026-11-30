@@ -6,7 +6,7 @@ import ProductCard from "../components/ProductCard";
 const categories = ["all", ...new Set(productData.map((p) => p.category))];
 
 export default function Products() {
-  // Search term URL me rehta hai: /products?q=rose
+  
   const [params, setParams] = useSearchParams();
   const query = params.get("q") || "";
   const [category, setCategory] = useState("all");
@@ -26,26 +26,19 @@ export default function Products() {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
-      <div className="flex flex-col sm:flex-row gap-2 mb-5">
-        <input
-          type="text"
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-          placeholder="Search products..."
-          className="flex-1 border rounded p-2 bg-white"
-        />
-        <select
-          value={category}
-          onChange={(e) => setCategory(e.target.value)}
-          className="border rounded p-2 bg-white capitalize"
-        >
-          {categories.map((c) => (
-            <option key={c} value={c}>
-              {c}
-            </option>
-          ))}
-        </select>
-      </div>
+    <div className="flex flex-col sm:flex-row sm:items-center gap-2 mb-5">
+  <select
+    value={category}
+    onChange={(e) => setCategory(e.target.value)}
+    className="w-full sm:w-44 border border-gray-300 rounded-lg px-3 py-2 bg-white capitalize text-sm focus:outline-none focus:border-green-600"
+  >
+    {categories.map((c) => (
+      <option key={c} value={c}>
+        {c}
+      </option>
+    ))}
+  </select>
+</div>
 
       {term && (
         <p className="text-sm text-gray-500 mb-4">
