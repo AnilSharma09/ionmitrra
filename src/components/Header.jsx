@@ -14,7 +14,7 @@ const NAV_LINKS = [
 
 const desktopLink = ({ isActive }) =>
   `font-bold transition-colors hover:text-green-700 ${
-    isActive ? "text-green-600" : "text-slate-800"
+    isActive ? "text-black-600" : "text-slate-800"
   }`;
 
 const mobileLink = ({ isActive }) =>

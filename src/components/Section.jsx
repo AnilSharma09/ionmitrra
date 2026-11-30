@@ -13,7 +13,7 @@ export default function Section(){
 
         <button
         onClick={() => navigate("/products")}
-        className=" cursor-pointer rounded-lg bg-blue-500 px-2 py-3 text-white font-bold transition hover:bg-blue-700">
+        className=" inline-block cursor-pointer rounded-lg shadow-lg shadow-green/20 hover:translate-y-0.5 bg-green-700 px-4 sm:px-6 py-3 sm:py-3.5 text-white font-bold transition-all hover:bg-green-800 text-sm sm:text-base">
             Shop Now
 
         </button>
