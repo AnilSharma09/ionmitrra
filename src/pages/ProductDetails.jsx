@@ -4,7 +4,8 @@ import { useEffect } from "react";
 import productData from "../data/productData.json";
 import ProductCard from "../components/ProductCard";
 import DetailCard from "../components/DetailCard";
-import { slugify } from "../utils/Slug";
+import { slugify } from "../utils/slug";
+
 
 
 export default function ProductDetails() {

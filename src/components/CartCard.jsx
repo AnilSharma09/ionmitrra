@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
 import { getDiscount } from "../utils/discount";
 import { useCartContext } from "../context/CartContext";
-import { slugify } from "../utils/Slug";
+import { slugify } from "../utils/slug";
+
 
 export default function CartCard() {
   const { cart, increaseQty, decreaseQty, removeFromCart } = useCartContext();
